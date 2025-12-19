@@ -1,0 +1,167 @@
+/* Definindo a fonte padrão do site */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f3f3;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Definindo um estilo para o título principal (h1) */
+h1 {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 3rem;
+    color: #d05cd3;
+    text-align: center;
+    margin: 20px 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para o subtítulo (h3) */
+h3 {
+    font-family: 'Noto Serif Lao', sans-serif;
+    font-size: 1.5rem;
+    color: #7a3d85;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Estilizando a imagem da Julia */
+.foto-julia {
+    text-align: center;  /* Centraliza a imagem */
+    margin-bottom: 20px;
+}
+
+.foto-julia img {
+    max-width: 60%;  /* Faz com que a imagem não ultrapasse o tamanho da tela */
+    height: auto;  /* Mantém a proporção da imagem */
+    border-radius: 300px;
+    box-shadow: -4px 0px 48px 81px rgba(0,0,0,0.1);
+}
+
+
+/* Estilo para o bloco de texto */
+.textinho {
+    background-color: #fff5f7;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: justify;
+    font-size: 1.1rem;
+    color: #5a3a60;
+    line-height: 1.6;
+}
+
+.textinho p {
+    margin-bottom: 20px;
+}
+
+/* Estilo para a imagem no final do texto */
+.textinho img {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Botão de agradecimento (se houver algum botão) */
+button {
+    background-color: #d05cd3;
+    color: white;
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #a53e9b;
+}
+
+/* Estilo para o final de agradecimento */
+div h1, div h3 {
+    color: #d05cd3;
+    text-align: center;
+    font-family: 'Brush Script MT', cursive;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+/* Efeito de transição suave para o texto */
+div h1, div h3 {
+    font-family: 'Brush Script MT', cursive;
+    color: #F7C2FD;  /* Cor do texto */
+    text-align: center;
+    text-shadow:
+        0 0 5px #d05cd3,  /* Brilho suave */
+        0 0 10px #d05cd3, /* Brilho mais forte */
+        0 0 15px #d05cd3, /* Mais brilho */
+        0 0 20px #ff00ff,  /* Glow mais forte e cor diferente para dar contraste */
+        0 0 30px #ff00ff,  /* Glow forte */
+        0 0 40px #ff00ff;  /* Glow muito forte */
+    animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+/* Animação para o efeito de glow pulsante */
+@keyframes glow {
+    0% {
+        text-shadow:
+            0 0 5px #d05cd3,
+            0 0 10px #d05cd3,
+            0 0 15px #d05cd3,
+            0 0 20px #ff00ff,
+            0 0 30px #ff00ff,
+            0 0 40px #ff00ff;
+    }
+    50% {
+        text-shadow:
+            0 0 10px #d05cd3,
+            0 0 20px #d05cd3,
+            0 0 30px #d05cd3,
+            0 0 40px #ff00ff,
+            0 0 50px #ff00ff,
+            0 0 60px #ff00ff;
+    }
+    100% {
+        text-shadow:
+            0 0 5px #d05cd3,
+            0 0 10px #d05cd3,
+            0 0 15px #d05cd3,
+            0 0 20px #ff00ff,
+            0 0 30px #ff00ff,
+            0 0 40px #ff00ff;
+    }
+}
+
+
+/* Animação de fade-in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Adicionando uma borda suave para as seções de texto */
+.foto-julia, .textinho, div {
+    border-radius: 15px;
+    margin: 0 10%;
+    padding: 15px;
+}
+
+/* Definindo o comportamento de fundo */
+body {
+    background: linear-gradient(135deg, #f9f3f3, #e1c6e2);
+    background-attachment: fixed;
+}
